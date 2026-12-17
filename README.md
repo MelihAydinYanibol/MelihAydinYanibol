@@ -18,6 +18,14 @@ I build self-hosted media tools, Windows utilities and a few fun experiments.
 
 ---
 
+## ⭐ Featured
+
+| Project | What it does |
+| :--- | :--- |
+| **[Coalide](https://github.com/MelihAydinYanibol/Coalide)** | Python tools for practicing English, with CLI/TUI helpers, word and pronunciation data, and report generation (including Telegram). |
+| **[PCV2](https://github.com/MelihAydinYanibol/PCV2)** | Windows parental-control system that tracks app usage, enforces daily time limits, grants temporary exceptions and runs a night lockdown. |
+| **[better-drpc](https://github.com/MelihAydinYanibol/better-drpc)** | Discord Rich Presence client for self-hosted media servers. |
+
 ## 🎵 Media & self-hosting
 
 | Project | What it does |
@@ -25,22 +33,14 @@ I build self-hosted media tools, Windows utilities and a few fun experiments.
 | **[Plx-dl](https://github.com/MelihAydinYanibol/Plx-dl)** | Downloads YouTube and Spotify tracks, playlists and albums as tagged MP3s straight into your Plex music library, with synced lyrics and title cleanup by a local Ollama model. |
 | **[Lyrate](https://github.com/MelihAydinYanibol/Lyrate)** | Live, time-synced lyrics in your browser for whatever is playing on Plex, using LRCLIB and spotdl as sources. |
 | **[ytfin](https://github.com/MelihAydinYanibol/ytfin)** | Keeps Jellyfin fed with YouTube. Watches playlists and channels, downloads new videos as MKV and writes metadata Jellyfin can read. |
-| **[better-drpc](https://github.com/MelihAydinYanibol/better-drpc)** | Discord Rich Presence client for self-hosted media servers. |
 
 ## 🖥️ Tools
 
 | Project | What it does |
 | :--- | :--- |
-| **[PCV2](https://github.com/MelihAydinYanibol/PCV2)** | Windows parental-control system that tracks app usage, enforces daily time limits, grants temporary exceptions and runs a night lockdown. |
 | **[pcv2-app](https://github.com/MelihAydinYanibol/pcv2-app)** | Companion app for PCV2. |
 | **[Tahtatopdf](https://github.com/MelihAydinYanibol/Tahtatopdf)** | Turns a book you can only read on screen into a PDF by capturing each page automatically and combining them. |
 | **[stream-grabber](https://github.com/MelihAydinYanibol/stream-grabber)** | Local tool with a browser UI for saving videos from web pages, one at a time or in bulk.<br><sub>*AI was used heavily in this project, mainly for reverse engineering m3u8 playback.*</sub> |
-
-## 📚 Learning
-
-| Project | What it does |
-| :--- | :--- |
-| **[Coalide](https://github.com/MelihAydinYanibol/Coalide)** | Python tools for practicing English, with CLI/TUI helpers, word and pronunciation data, and report generation (including Telegram). |
 
 ## ✍️ Writing
 
